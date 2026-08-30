@@ -1,0 +1,631 @@
+1. Two Sum – Sorted Array
+Problem Statement
+
+Given a 0-indexed integer array nums sorted in non-decreasing order, find two numbers such that they add up to a specific target. Return their 1-based indices.
+
+Input Format
+Line 1: Integer n
+Line 2: n space-separated integers representing nums
+Line 3: Integer target
+Output Format
+
+Print two space-separated integers representing the 1-based indices.
+
+Sample Input
+4
+2 7 11 15
+9
+Sample Output
+1 2
+Constraints
+2 ≤ n ≤ 10⁵
+nums is sorted in non-decreasing order.
+Exactly one valid answer exists.
+Time Complexity
+
+O(n)
+
+Space Complexity
+
+O(1)
+
+2. Container With Most Water
+Problem Statement
+
+You are given an integer array height. Find two vertical lines that, together with the x-axis, form a container capable of storing the maximum amount of water.
+
+Input Format
+Line 1: Integer n
+Line 2: n space-separated integers representing height
+Output Format
+
+Print a single integer representing the maximum water capacity.
+
+Sample Input
+9
+1 8 6 2 5 4 8 3 7
+Sample Output
+49
+Constraints
+2 ≤ n ≤ 10⁵
+0 ≤ height[i] ≤ 10⁴
+Time Complexity
+
+O(n)
+
+Space Complexity
+
+O(1)
+
+3. 3Sum Target
+Problem Statement
+
+Given an integer array nums and an integer target, print all unique triplets whose sum is equal to target.
+
+Input Format
+Line 1: Integer n
+Line 2: n space-separated integers representing nums
+Line 3: Integer target
+Output Format
+
+Print each unique triplet on a new line with space-separated values.
+
+Sample Input
+6
+-1 0 1 2 -1 -4
+0
+Sample Output
+-1 -1 2
+-1 0 1
+Constraints
+3 ≤ n ≤ 10³
+-10⁵ ≤ nums[i] ≤ 10⁵
+Time Complexity
+
+O(n²)
+
+Space Complexity
+
+O(1) excluding output storage
+
+4. Valid Palindrome String
+Problem Statement
+
+A string is a palindrome if, after converting uppercase letters to lowercase and removing all non-alphanumeric characters, it reads the same forward and backward. Print true if the string is a palindrome; otherwise, print false.
+
+Input Format
+Line 1: String s
+Output Format
+
+Print true or false.
+
+Sample Input
+A man, a plan, a canal: Panama
+Sample Output
+true
+Constraints
+1 ≤ s.length ≤ 2 × 10⁵
+s consists of printable ASCII characters.
+Time Complexity
+
+O(n)
+
+Space Complexity
+
+O(1)
+
+5. Move Zeroes to End
+Problem Statement
+
+Given an integer array nums, move all 0s to the end while maintaining the relative order of the non-zero elements. The modification must be done in-place.
+
+Input Format
+Line 1: Integer n
+Line 2: n space-separated integers representing nums
+Output Format
+
+Print the modified array as space-separated integers.
+
+Sample Input
+5
+0 1 0 3 12
+Sample Output
+1 3 12 0 0
+Constraints
+1 ≤ n ≤ 10⁵
+-10⁹ ≤ nums[i] ≤ 10⁹
+Time Complexity
+
+O(n)
+
+Space Complexity
+
+O(1)
+
+6. Remove Duplicates from Sorted Array
+Problem Statement
+
+Given a sorted integer array nums, remove duplicates in-place so that each unique element appears only once. Print the number of unique elements and the unique elements.
+
+Input Format
+Line 1: Integer n
+Line 2: n space-separated sorted integers
+Output Format
+Line 1: Number of unique elements
+Line 2: Unique elements separated by spaces
+Sample Input
+10
+0 0 1 1 1 2 2 3 3 4
+Sample Output
+5
+0 1 2 3 4
+Constraints
+1 ≤ n ≤ 10⁵
+nums is sorted in non-decreasing order.
+Time Complexity
+
+O(n)
+
+Space Complexity
+
+O(1)
+
+7. Two Sum II – Input Array Is Sorted
+Problem Statement
+
+Given a 1-indexed sorted array numbers and an integer target, find two numbers whose sum equals the target. Print their 1-based indices.
+
+Input Format
+Line 1: Integer n
+Line 2: n space-separated integers
+Line 3: Integer target
+Output Format
+
+Print two space-separated 1-based indices.
+
+Sample Input
+4
+2 7 11 15
+9
+Sample Output
+1 2
+Constraints
+2 ≤ n ≤ 10⁵
+numbers is sorted in non-decreasing order.
+Exactly one valid answer exists.
+Time Complexity
+
+O(n)
+
+Space Complexity
+
+O(1)
+
+8. Trapping Rain Water
+Problem Statement
+
+Given an array of non-negative integers representing an elevation map, calculate the total amount of water trapped after raining.
+
+Input Format
+Line 1: Integer n
+Line 2: n space-separated integers representing height
+Output Format
+
+Print a single integer representing the total trapped water.
+
+Sample Input
+12
+0 1 0 2 1 0 1 3 2 1 2 1
+Sample Output
+6
+Constraints
+1 ≤ n ≤ 10⁵
+0 ≤ height[i] ≤ 10⁵
+Time Complexity
+
+O(n)
+
+Space Complexity
+
+O(1)
+
+9. Squares of a Sorted Array
+Problem Statement
+
+Given an integer array nums sorted in non-decreasing order, print the squares of all elements in non-decreasing order.
+
+Input Format
+Line 1: Integer n
+Line 2: n space-separated integers
+Output Format
+
+Print the sorted squares as space-separated integers.
+
+Sample Input
+5
+-4 -1 0 3 10
+Sample Output
+0 1 9 16 100
+Constraints
+1 ≤ n ≤ 10⁵
+-10⁴ ≤ nums[i] ≤ 10⁴
+nums is sorted in non-decreasing order.
+Time Complexity
+
+O(n)
+
+Space Complexity
+
+O(n) for the output array
+
+10. Sort Colors – Dutch National Flag
+Problem Statement
+
+Given an array containing only 0, 1, and 2, sort the array in-place so that all 0s come first, followed by 1s and then 2s.
+
+Input Format
+Line 1: Integer n
+Line 2: n space-separated integers containing only 0, 1, and 2
+Output Format
+
+Print the sorted array.
+
+Sample Input
+6
+2 0 2 1 1 0
+Sample Output
+0 0 1 1 2 2
+Constraints
+1 ≤ n ≤ 10⁵
+nums[i] is either 0, 1, or 2.
+Time Complexity
+
+O(n)
+
+Space Complexity
+
+O(1)
+
+11. Is Subsequence
+Problem Statement
+
+Given two strings s and t, print true if s is a subsequence of t; otherwise, print false.
+
+A subsequence is formed by deleting some or no characters without changing the relative order of the remaining characters.
+
+Input Format
+Line 1: String s
+Line 2: String t
+Output Format
+
+Print true or false.
+
+Sample Input
+abc
+ahbgdc
+Sample Output
+true
+Constraints
+0 ≤ s.length ≤ 10⁵
+0 ≤ t.length ≤ 10⁵
+Time Complexity
+
+O(n + m)
+
+Space Complexity
+
+O(1)
+
+12. Reverse Vowels of a String
+Problem Statement
+
+Given a string s, reverse only its vowels and print the resulting string. Vowels are a, e, i, o, u and can appear in both uppercase and lowercase.
+
+Input Format
+Line 1: String s
+Output Format
+
+Print the string after reversing its vowels.
+
+Sample Input
+hello
+Sample Output
+holle
+Constraints
+1 ≤ s.length ≤ 3 × 10⁵
+s consists of printable ASCII characters.
+Time Complexity
+
+O(n)
+
+Space Complexity
+
+O(n) due to string/character array storage
+
+13. 4Sum
+Problem Statement
+
+Given an integer array nums and an integer target, print all unique quadruplets whose sum is equal to target.
+
+Input Format
+Line 1: Integer n
+Line 2: n space-separated integers representing nums
+Line 3: Integer target
+Output Format
+
+Print each unique quadruplet on a new line.
+
+Sample Input
+6
+1 0 -1 0 -2 2
+0
+Sample Output
+-2 -1 1 2
+-2 0 0 2
+-1 0 0 1
+Constraints
+4 ≤ n ≤ 200
+-10⁹ ≤ nums[i] ≤ 10⁹
+Time Complexity
+
+O(n³)
+
+Space Complexity
+
+O(1) excluding output storage
+
+14. Partition Array According to Given Pivot
+Problem Statement
+
+Given an integer array nums and an integer pivot, rearrange the array such that:
+
+Elements less than pivot come first.
+Elements equal to pivot come next.
+Elements greater than pivot come last.
+The relative order within each group is preserved.
+Input Format
+Line 1: Integer n
+Line 2: n space-separated integers
+Line 3: Integer pivot
+Output Format
+
+Print the partitioned array as space-separated integers.
+
+Sample Input
+9
+9 12 5 10 14 3 10 2 10
+10
+Sample Output
+9 5 3 2 10 10 10 12 14
+Constraints
+1 ≤ n ≤ 10⁵
+-10⁶ ≤ nums[i] ≤ 10⁶
+Time Complexity
+
+O(n)
+
+Space Complexity
+
+O(n)
+
+15. Minimum Size Subarray Sum
+Problem Statement
+
+Given an array of positive integers nums and a positive integer target, find the minimum length of a contiguous subarray whose sum is greater than or equal to target. If no such subarray exists, print 0.
+
+Input Format
+Line 1: Integer n
+Line 2: n space-separated integers
+Line 3: Integer target
+Output Format
+
+Print a single integer representing the minimum subarray length.
+
+Sample Input
+6
+2 3 1 2 4 3
+7
+Sample Output
+2
+Constraints
+1 ≤ n ≤ 10⁵
+1 ≤ nums[i] ≤ 10⁵
+1 ≤ target ≤ 10⁹
+Time Complexity
+
+O(n)
+
+Space Complexity
+
+O(1)
+
+16. Rearrange Array Elements by Sign
+Problem Statement
+
+You are given an array of even length containing an equal number of positive and negative integers. Rearrange the elements so that positive and negative numbers appear alternately, starting with a positive number, while preserving their relative order.
+
+Input Format
+Line 1: Even integer n
+Line 2: n space-separated integers
+Output Format
+
+Print the rearranged array.
+
+Sample Input
+6
+3 1 -2 -5 2 -4
+Sample Output
+3 -2 1 -5 2 -4
+Constraints
+2 ≤ n ≤ 10⁵
+n is even.
+The number of positive and negative elements is equal.
+Time Complexity
+
+O(n)
+
+Space Complexity
+
+O(n)
+
+17. Shortest Unsorted Continuous Subarray
+Problem Statement
+
+Given an integer array nums, find the shortest continuous subarray such that sorting only that subarray will make the entire array sorted in non-decreasing order.
+
+Print the length of that subarray.
+
+Input Format
+Line 1: Integer n
+Line 2: n space-separated integers
+Output Format
+
+Print a single integer representing the length of the shortest unsorted subarray.
+
+Sample Input
+7
+2 6 4 8 10 9 15
+Sample Output
+5
+Constraints
+1 ≤ n ≤ 10⁵
+-10⁵ ≤ nums[i] ≤ 10⁵
+Time Complexity
+
+O(n)
+
+Space Complexity
+
+O(1)
+
+18. Boats to Save People
+Problem Statement
+
+You are given an array people, where each element represents a person's weight, and an integer limit representing the maximum weight a boat can carry.
+
+Each boat can carry at most two people, provided their combined weight does not exceed limit. Find the minimum number of boats required.
+
+Input Format
+Line 1: Integer n
+Line 2: n space-separated integers representing weights
+Line 3: Integer limit
+Output Format
+
+Print a single integer representing the minimum number of boats required.
+
+Sample Input
+4
+3 2 2 1
+3
+Sample Output
+3
+Constraints
+1 ≤ n ≤ 10⁵
+1 ≤ people[i] ≤ limit
+1 ≤ limit ≤ 10⁹
+Time Complexity
+
+O(n log n) due to sorting
+
+Space Complexity
+
+O(1) auxiliary space, excluding sorting implementation
+
+19. String Compression
+Problem Statement
+
+Given an array of characters chars, compress it in-place.
+
+For every group of consecutive repeating characters:
+
+Add the character.
+If the count is greater than 1, add the count after the character.
+
+Print the compressed length and the compressed characters.
+
+Input Format
+Line 1: Integer n
+Line 2: n space-separated characters
+Output Format
+Line 1: Integer representing the compressed length.
+Line 2: Compressed characters separated by spaces.
+Sample Input
+7
+a a b b c c c
+Sample Output
+6
+a 2 b 2 c 3
+Constraints
+1 ≤ n ≤ 10⁵
+Each character may be a lowercase letter, uppercase letter, digit, or symbol.
+Time Complexity
+
+O(n)
+
+Space Complexity
+
+O(1)
+
+20. Backspace String Compare
+Problem Statement
+
+Given two strings s and t, determine whether they are equal after processing the # character as a backspace.
+
+Print true if both strings become equal; otherwise, print false.
+
+Input Format
+Line 1: String s
+Line 2: String t
+Output Format
+
+Print true or false.
+
+Sample Input
+ab#c
+ad#c
+Sample Output
+true
+Constraints
+1 ≤ s.length, t.length ≤ 10⁵
+s and t contain lowercase letters and #.
+Time Complexity
+
+O(n + m)
+
+Space Complexity
+
+O(1)
+
+21. 3Sum Closest
+Problem Statement
+
+Given an integer array nums and an integer target, find three integers whose sum is closest to the target. Print the sum of those three integers.
+
+Input Format
+Line 1: Integer n
+Line 2: n space-separated integers
+Line 3: Integer target
+Output Format
+
+Print a single integer representing the closest triplet sum.
+
+Sample Input
+4
+-1 2 1 -4
+1
+Sample Output
+2
+Constraints
+3 ≤ n ≤ 10⁴
+-10⁵ ≤ nums[i] ≤ 10⁵
+-10⁹ ≤ target ≤ 10⁹
+
+Time Complexity
+
+O(n²)
+
+Space Complexity
+
+O(1) excluding sorting implementation
+
+This gives you all 21 problems in a consistent coding-assessment format based on the uploaded question sheet.
